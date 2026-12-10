@@ -217,6 +217,17 @@ p + p{margin-top:7px}
 .btn.sm{height:34px;font-size:13px;padding:0 13px}
 .btn svg{flex:0 0 auto}
 
+/* ---------- official site shortcut links ---------- */
+.foot-row{
+  margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.foot-row .small{flex:1 1 auto;min-width:0}
+.acc-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+a.tag.link{text-decoration:none;gap:7px;transition:border-color .14s,color .14s,background .14s}
+a.tag.link:hover{border-color:var(--pink);color:#FFFBFC;background:rgba(255,255,255,.12)}
+a.tag.link svg{flex:0 0 auto;opacity:.9}
+
 /* ---------- practice files (Google Drive) ---------- */
 .dlbox{
   background:var(--card);border:1px solid var(--line);border-radius:11px;
@@ -988,7 +999,12 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
                   <div>가정통신문·생기부·상담 기록지 등 학교 양식</div>
                   <div>크롬 확장으로 웹페이지에서 바로 실행</div>
                 </div>
-                <p class="small" style="margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);color:rgba(255,251,252,.55)">한글 에디터 · 업무 도구 · 크롬 확장</p>
+                <div class="foot-row">
+                  <span class="small">한글 에디터 · 업무 도구 · 크롬 확장</span>
+                  <a class="btn sm" href="https://mycl.io/" target="_blank" rel="noopener">마이클 바로가기
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
+                </div>
               </div>
             </div>
             <div class="col" style="flex:1.18">
@@ -1157,7 +1173,12 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
               <div class="card" style="height:100%">
                 <div class="acc-head">
                   <h3>체험 계정 10개</h3>
-                  <span class="tag pink">12/10(목) 활성화 · 1회용</span>
+                  <div class="acc-right">
+                    <span class="tag pink">12/10(목) 활성화 · 1회용</span>
+                    <a class="btn sm" href="https://mycl.io/" target="_blank" rel="noopener">mycl.io 열기
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                    </a>
+                  </div>
                 </div>
                 <div class="mini-steps mt12">
                   <div class="ms"><b>1</b><span>mycl.io 접속</span></div>
@@ -1243,7 +1264,12 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
                   <div>학생 앱 제출은 자동 채점, 종이는 QR 채점</div>
                   <div>리포트와 오답 학습지까지 같은 화면에서</div>
                 </div>
-                <p class="small" style="margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);color:rgba(255,251,252,.55)">학습지 · 채점 · 분석 · 오답</p>
+                <div class="foot-row">
+                  <span class="small">학습지 · 채점 · 분석 · 오답</span>
+                  <a class="btn sm" href="https://www.schoolflat.com/" target="_blank" rel="noopener">스쿨플랫 바로가기
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
+                </div>
               </div>
             </div>
             <div class="col" style="flex:1.18">
@@ -1595,8 +1621,12 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
                 <h3 class="mt8" style="font-size:22px">오늘 자료는 같은 주소로 다시 열립니다</h3>
                 <p class="small" style="margin-top:8px">연수 뒤에 천천히 따라 하실 수 있게 그대로 두겠습니다. 막히는 부분은 편하게 물어보세요.</p>
                 <div class="acc-tools mt12">
-                  <span class="tag dark">mycl.io</span>
-                  <span class="tag dark">schoolflat.com</span>
+                  <a class="tag dark link" href="https://mycl.io/" target="_blank" rel="noopener">mycl.io 바로가기
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
+                  <a class="tag dark link" href="https://www.schoolflat.com/" target="_blank" rel="noopener">schoolflat.com 바로가기
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
                 </div>
               </div>
             </div>
