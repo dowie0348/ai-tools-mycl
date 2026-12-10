@@ -217,6 +217,44 @@ p + p{margin-top:7px}
 .btn.sm{height:34px;font-size:13px;padding:0 13px}
 .btn svg{flex:0 0 auto}
 
+/* ---------- practice files (Google Drive) ---------- */
+.dlbox{
+  background:var(--card);border:1px solid var(--line);border-radius:11px;
+  padding:11px 12px 12px;box-shadow:0 1px 2px rgba(35,20,32,.025);
+}
+.dlbox .hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dlbox .hd .k{font-size:10.5px;letter-spacing:.12em}
+.dlbox .hd .btn{flex:0 0 auto}
+.dlfiles{display:flex;flex-wrap:wrap;gap:6px}
+.dlbox .dlfiles{margin-top:9px}
+.dlfiles a{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:4px 9px;border:1px solid var(--line);border-radius:7px;background:var(--bg);
+  font-size:12px;font-weight:600;color:var(--body);text-decoration:none;
+  letter-spacing:-.01em;line-height:1.4;
+  transition:border-color .14s,color .14s,background .14s;
+}
+.dlfiles a:hover{border-color:var(--pink);color:var(--accent);background:#FFF7FB}
+.dlfiles .ext{font-size:9.5px;font-weight:800;letter-spacing:.06em;color:var(--accent);flex:0 0 auto}
+
+a.dlbar{
+  display:flex;align-items:center;gap:14px;
+  padding:11px 16px;border:1px solid var(--line);border-radius:11px;background:var(--surface);
+  text-decoration:none;color:inherit;transition:border-color .16s,background .16s;
+}
+a.dlbar:hover{border-color:var(--pink);background:#FFF7FB}
+a.dlbar .lab{
+  flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+}
+a.dlbar .txt{font-size:15px;font-weight:600;color:var(--body);letter-spacing:-.012em}
+a.dlbar .txt b{color:var(--ink);font-weight:700}
+a.dlbar .go{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--accent)}
+a.dlbar .exts{display:flex;align-items:center;gap:6px;margin-left:auto;flex:0 0 auto}
+a.dlbar .exts span{
+  font-size:9.5px;font-weight:800;letter-spacing:.06em;color:var(--accent);
+  padding:3px 6px;border:1px solid var(--line);border-radius:5px;background:var(--card);
+}
+
 .band{
   display:flex;align-items:center;gap:14px;
   padding:20px 26px;border-radius:12px;
@@ -664,6 +702,11 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
   .six-i b{font-size:14.5px}
   .six-i span:last-child{grid-column:2;font-size:11.5px}
 
+  .dlfiles a{font-size:11.5px;padding:5px 8px}
+  a.dlbar{flex-wrap:wrap;gap:8px 10px;padding:11px 13px}
+  a.dlbar .txt{font-size:13px}
+  a.dlbar .exts{margin-left:0;order:3}
+
   .acc-grid{grid-template-columns:1fr;gap:7px}
   .acc{height:44px}
   .acc code{font-size:14px}
@@ -888,9 +931,22 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
                 <div class="mt16 stack">
                   <div class="mini"><span class="tag pink">필수</span><span>크롬이 설치된 노트북 또는 데스크톱</span></div>
                   <div class="mini"><span class="tag blue">선택</span><span>휴대폰 — QR 채점 시연을 같이 볼 때</span></div>
-                  <div class="mini"><span class="tag teal">자료</span><span>이 페이지 하나로 오늘 자료가 끝납니다</span></div>
                 </div>
-                <p class="tiny mt16">연수 뒤에는 같은 주소로 다시 열어 보실 수 있습니다. 체험 계정과 이용권 안내는 9번 장에 모아 두었습니다.</p>
+                <div class="dlbox mt14">
+                  <div class="hd">
+                    <span class="k">오늘의 실습 파일 4종</span>
+                    <a class="btn sm" href="https://drive.google.com/drive/folders/1loy8PSo4hnwZLISgQbFeMUbsWMI5mITK" target="_blank" rel="noopener">전체 받기
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></svg>
+                    </a>
+                  </div>
+                  <div class="dlfiles">
+                    <a href="https://drive.google.com/uc?export=download&amp;id=1i3P-_lc9o0-j1X181iK3apwb8hfBkp1F" target="_blank" rel="noopener"><span class="ext">HWP</span>실습1 · 한글 안내문</a>
+                    <a href="https://drive.google.com/uc?export=download&amp;id=1K7P_cEGLjZXySB4Sy0nTFCAWi5F2J5Pp" target="_blank" rel="noopener"><span class="ext">DOCX</span>실습2 · 실습 메모</a>
+                    <a href="https://drive.google.com/uc?export=download&amp;id=1_A393lOdy11DmrD-lnqnqZBpL4xHuLDG" target="_blank" rel="noopener"><span class="ext">TXT</span>실습2 · 메모 텍스트</a>
+                    <a href="https://drive.google.com/uc?export=download&amp;id=1G2OrCqCYvaunvZ8zSHG3bu-F-3sSTip3" target="_blank" rel="noopener"><span class="ext">PDF</span>실습 가이드</a>
+                  </div>
+                  <p class="tiny mt10">연수 뒤에도 같은 주소에서 다시 받으실 수 있습니다.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -1140,6 +1196,14 @@ figure.shot figcaption b{color:var(--body);font-weight:600}
               </div>
             </div>
           </div>
+          <a class="dlbar" href="https://drive.google.com/drive/folders/1loy8PSo4hnwZLISgQbFeMUbsWMI5mITK" target="_blank" rel="noopener">
+            <span class="lab">실습 파일</span>
+            <span class="txt">실습에 쓰는 파일 <b>4종</b>을 드라이브에서 바로 받으세요</span>
+            <span class="exts"><span>HWP</span><span>DOCX</span><span>TXT</span><span>PDF</span></span>
+            <span class="go">드라이브 폴더 열기
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </span>
+          </a>
           <p class="tiny">체험 계정은 오늘 연수 참석자용입니다. 외부에 공유되면 다른 곳에서 먼저 로그인될 수 있으니 이 자리에서만 사용해 주세요.</p>
         </div>
       </section>
